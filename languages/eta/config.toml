@@ -1,0 +1,11 @@
+name = "Eta"
+grammar = "embedded_template"
+path_suffixes = ["eta"]
+brackets = [
+  { start = "<%", end = "%>", close = true, newline = false },
+  { start = "(", end = ")", close = true, newline = false },
+  { start = "[", end = "]", close = true, newline = false },
+  { start = "{", end = "}", close = true, newline = true },
+  { start = "\"", end = "\"", close = true, newline = false },
+  { start = "'", end = "'", close = true, newline = false },
+]

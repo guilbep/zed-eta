@@ -1,0 +1,13 @@
+id = "eta"
+name = "Eta"
+version = "0.0.1"
+schema_version = 1
+authors = ["Pierre Guilbert <contact@pierreguilbert.com>"]
+description = "Eta template language support for Zed"
+repository = "https://github.com/guilbep/zed-eta"
+
+# Pinned to the upstream tree-sitter-embedded-template grammar, which
+# explicitly supports Eta alongside ERB/EJS (same <% %> delimiter family).
+[grammars.embedded_template]
+repository = "https://github.com/tree-sitter/tree-sitter-embedded-template"
+commit = "3499d85f0a0d937c507a4a65368f2f63772786e1"
